@@ -1,0 +1,303 @@
+.game-page {
+  min-height: 100vh;
+  padding: 1rem;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.game-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.game-title {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+  color: #0d5c4a;
+}
+
+.game-teams {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.team-block {
+  padding: 0.5rem 1rem;
+  border-radius: 12px;
+  min-width: 140px;
+}
+
+.team-block.team-a {
+  background: rgba(13, 92, 74, 0.12);
+  border: 1px solid rgba(13, 92, 74, 0.3);
+}
+
+.team-block.team-b {
+  background: rgba(26, 95, 122, 0.12);
+  border: 1px solid rgba(26, 95, 122, 0.3);
+}
+
+.team-name {
+  font-weight: 700;
+  font-size: 0.9rem;
+  display: block;
+  margin-bottom: 0.35rem;
+}
+
+.team-block.team-a .team-name {
+  color: #0d5c4a;
+}
+
+.team-block.team-b .team-name {
+  color: #1a5f7a;
+}
+
+.player-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.player-tag {
+  font-size: 0.8rem;
+  padding: 0.2rem 0.5rem;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 6px;
+}
+
+.game-main {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(26, 46, 42, 0.1);
+  padding: 1.5rem;
+}
+
+.waiting-card {
+  text-align: center;
+  padding: 2rem;
+  color: #4a6b64;
+}
+
+.waiting-hint {
+  font-size: 0.9rem;
+  margin-top: 0.75rem;
+  opacity: 0.9;
+}
+
+.question-card {
+  position: relative;
+  padding-top: 3rem;
+}
+
+.timer-ring {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 3px solid #c5d9d4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: #2d4a44;
+}
+
+.timer-ring[data-active="true"] {
+  border-color: #c45c5c;
+  color: #c45c5c;
+}
+
+.question-index {
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+  color: #4a6b64;
+}
+
+.question-text {
+  margin: 0 0 1.25rem;
+  font-size: 1.1rem;
+  line-height: 1.45;
+  color: #1a2e2a;
+}
+
+.options-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.option-btn {
+  padding: 0.85rem 1rem;
+  text-align: left;
+  border: 2px solid #e0ebe8;
+  border-radius: 10px;
+  background: #f8fcfa;
+  font-size: 1rem;
+  color: #1a2e2a;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.option-btn:hover:not(:disabled) {
+  border-color: #0d5c4a;
+  background: rgba(13, 92, 74, 0.06);
+}
+
+.option-btn.selected {
+  border-color: #0d5c4a;
+  background: rgba(13, 92, 74, 0.1);
+}
+
+.option-btn:disabled {
+  cursor: default;
+  opacity: 0.85;
+}
+
+.feedback {
+  margin-top: 1rem;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.feedback.correct {
+  color: #0d5c4a;
+}
+
+.feedback.wrong {
+  color: #c45c5c;
+}
+
+.explanation-card {
+  padding: 1rem 0;
+}
+
+.explanation-card h3 {
+  margin: 0 0 0.75rem;
+  color: #0d5c4a;
+  font-size: 1.1rem;
+}
+
+.explanation-question {
+  font-weight: 600;
+  color: #2d4a44;
+  margin-bottom: 0.5rem;
+}
+
+.explanation-text {
+  color: #4a6b64;
+  line-height: 1.5;
+  margin-bottom: 0.5rem;
+}
+
+.explanation-correct {
+  font-size: 0.9rem;
+  color: #0d5c4a;
+  margin: 0;
+}
+
+.result-card {
+  padding: 0.5rem 0;
+}
+
+.winner-banner {
+  text-align: center;
+  font-size: 1.5rem;
+  margin: 0 0 1.5rem;
+  padding: 0.75rem;
+  border-radius: 12px;
+}
+
+.winner-banner.team-a {
+  background: rgba(13, 92, 74, 0.15);
+  color: #0d5c4a;
+}
+
+.winner-banner.team-b {
+  background: rgba(26, 95, 122, 0.15);
+  color: #1a5f7a;
+}
+
+.score-table {
+  margin-bottom: 1.5rem;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #e0ebe8;
+}
+
+.score-row {
+  display: grid;
+  grid-template-columns: 1fr 80px 60px;
+  gap: 0.5rem;
+  padding: 0.6rem 1rem;
+  font-size: 0.95rem;
+}
+
+.score-row.header {
+  background: #e8f4f2;
+  font-weight: 600;
+  color: #2d4a44;
+}
+
+.score-row:not(.header) {
+  background: #fff;
+  border-top: 1px solid #e0ebe8;
+}
+
+.review-section {
+  margin-bottom: 1.5rem;
+}
+
+.review-section h3 {
+  margin: 0 0 0.75rem;
+  color: #2d4a44;
+  font-size: 1rem;
+}
+
+.explanation-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.explanation-list li {
+  padding: 0.75rem;
+  background: #f8fcfa;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+  border-left: 4px solid #0d5c4a;
+}
+
+.explanation-list li strong {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 0.9rem;
+  color: #1a2e2a;
+}
+
+.explanation-list li p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #4a6b64;
+  line-height: 1.4;
+}
+
+.back-btn {
+  display: block;
+  width: 100%;
+  padding: 0.85rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(135deg, #0d5c4a 0%, #0a7a62 100%);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  opacity: 0.95;
+}
